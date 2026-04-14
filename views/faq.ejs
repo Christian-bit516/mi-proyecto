@@ -1,0 +1,49 @@
+<%- include('partials/header') %>
+
+<main class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-grow w-full">
+    <div class="text-center mb-12">
+        <span class="text-brand-600 font-semibold tracking-wider uppercase text-sm">Soporte</span>
+        <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mt-2">Preguntas Frecuentes</h1>
+        <p class="mt-4 text-lg text-slate-500">Respuestas rápidas a las consultas más comunes de nuestros usuarios.</p>
+    </div>
+
+    <div class="space-y-6">
+        <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-brand-200 transition-colors duration-300 flex flex-col md:flex-row gap-6">
+            <div class="flex-shrink-0">
+                <div class="w-12 h-12 bg-brand-50 rounded-full flex items-center justify-center text-brand-600 text-xl">
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold text-slate-800 mb-2">¿Cuál es el horario de soporte en vivo?</h3>
+                <p class="text-slate-500 leading-relaxed text-sm">Nuestro equipo de expertos atiende de <strong class="text-slate-700">Lunes a Viernes de 8:00 AM a 6:00 PM</strong>. Los tickets de emergencia generados fuera de este horario serán priorizados a primera hora del siguiente día hábil.</p>
+            </div>
+        </div>
+
+        <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-brand-200 transition-colors duration-300 flex flex-col md:flex-row gap-6">
+            <div class="flex-shrink-0">
+                <div class="w-12 h-12 bg-brand-50 rounded-full flex items-center justify-center text-brand-600 text-xl">
+                    <i class="fa-solid fa-boxes-stacked"></i>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold text-slate-800 mb-2">¿Venden repuestos físicos o solo ofrecen servicios?</h3>
+                <p class="text-slate-500 leading-relaxed text-sm">Ofrecemos soluciones integrales. Puedes revisar la disponibilidad de componentes de hardware, accesorios y licencias de software directamente en nuestra sección de <a href="/products" class="text-brand-600 hover:text-brand-800 font-medium underline decoration-brand-200 underline-offset-4">Inventario Administrativo</a>.</p>
+            </div>
+        </div>
+
+        <div class="bg-white p-6 md:p-8 rounded-2xl shadow-sm border border-slate-100 hover:border-brand-200 transition-colors duration-300 flex flex-col md:flex-row gap-6">
+            <div class="flex-shrink-0">
+                <div class="w-12 h-12 bg-brand-50 rounded-full flex items-center justify-center text-brand-600 text-xl">
+                    <i class="fa-solid fa-ticket"></i>
+                </div>
+            </div>
+            <div>
+                <h3 class="text-xl font-bold text-slate-800 mb-2">¿Cómo realizo el seguimiento de mi ticket?</h3>
+                <p class="text-slate-500 leading-relaxed text-sm">Al enviar tu requerimiento mediante el formulario de contacto, el sistema asignará automáticamente un <strong class="text-slate-700">ID de seguimiento</strong>. Recibirás actualizaciones en tiempo real en tu correo electrónico con cada cambio de estado.</p>
+            </div>
+        </div>
+    </div>
+</main>
+
+<%- include('partials/footer') %>

@@ -1,0 +1,64 @@
+<%- include('partials/header') %>
+
+<main class="flex-grow">
+    <div class="relative bg-brand-900 overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+        <div class="absolute inset-0 bg-gradient-to-br from-brand-900 via-slate-800 to-brand-900 opacity-90"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 text-center lg:py-32">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white tracking-tight mb-6">
+                Soporte Técnico <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Inteligente</span>
+            </h1>
+            <p class="mt-4 max-w-2xl text-lg md:text-xl mx-auto text-slate-300 font-light">
+                Infraestructura, mantenimiento y soluciones de software escalables. Mantén la continuidad de tu negocio con nuestro equipo especializado.
+            </p>
+            <div class="mt-10 flex justify-center gap-4 flex-col sm:flex-row">
+                <a href="/contact" class="px-8 py-3.5 rounded-lg text-sm font-semibold text-brand-900 bg-white hover:bg-slate-50 hover:scale-105 transition-all duration-300 shadow-[0_0_20px_rgba(255,255,255,0.3)]">
+                    Generar Ticket
+                </a>
+                <a href="/products" class="px-8 py-3.5 border border-slate-600 text-sm font-semibold rounded-lg text-white hover:bg-slate-800 hover:border-slate-500 transition-all duration-300">
+                    Explorar Catálogo
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 -mt-10 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl border border-slate-100 p-8 transform hover:-translate-y-1 transition-all duration-300 group">
+                <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-brand-600 text-xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-800 mb-3">Soluciones de Software</h3>
+                <p class="text-slate-500 mb-6 leading-relaxed text-sm">Optimización de sistemas, limpieza de malware y configuración de entornos de desarrollo seguros.</p>
+                <a href="/guides" class="text-brand-600 font-medium text-sm group-hover:text-brand-800 flex items-center">
+                    Ver manuales <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i>
+                </a>
+            </div>
+            
+            <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl border border-slate-100 p-8 transform hover:-translate-y-1 transition-all duration-300 group">
+                <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-brand-600 text-xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-800 mb-3">Soporte Hardware</h3>
+                <p class="text-slate-500 mb-6 leading-relaxed text-sm">Diagnóstico preciso y reemplazo de componentes para maximizar la vida útil de tus equipos.</p>
+                <a href="/contact" class="text-brand-600 font-medium text-sm group-hover:text-brand-800 flex items-center">
+                    Solicitar revisión <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i>
+                </a>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-sm hover:shadow-xl border border-slate-100 p-8 transform hover:-translate-y-1 transition-all duration-300 group">
+                <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center text-brand-600 text-xl mb-6 group-hover:bg-brand-600 group-hover:text-white transition-colors duration-300">
+                    <i class="fa-solid fa-server"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-800 mb-3">Infraestructura</h3>
+                <p class="text-slate-500 mb-6 leading-relaxed text-sm">Provisión de repuestos de alta calidad y licencias oficiales para entornos corporativos.</p>
+                <a href="/products" class="text-brand-600 font-medium text-sm group-hover:text-brand-800 flex items-center">
+                    Ver inventario <i class="fa-solid fa-arrow-right ml-2 text-xs transition-transform group-hover:translate-x-1"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</main>
+
+<%- include('partials/footer') %>

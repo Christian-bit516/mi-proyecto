@@ -1,0 +1,46 @@
+<%- include('partials/header') %>
+
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex-grow w-full">
+    <div class="text-center mb-16">
+        <h1 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">Base de Conocimiento</h1>
+        <p class="mt-4 text-lg text-slate-500 max-w-2xl mx-auto">Manuales y tutoriales detallados para optimizar tu infraestructura tecnológica y resolver incidencias por tu cuenta.</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl border border-slate-100 overflow-hidden transform hover:-translate-y-1 transition-all duration-300 flex flex-col">
+            <div class="h-2 bg-brand-500 w-full"></div>
+            <div class="p-8 flex-grow">
+                <div class="flex items-center mb-4 text-brand-600">
+                    <i class="fa-brands fa-windows text-2xl mr-3"></i>
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Sistema Operativo</span>
+                </div>
+                <h3 class="text-2xl font-bold text-slate-800 mb-3">Cómo optimizar Windows 10/11</h3>
+                <p class="text-slate-500 mb-6 leading-relaxed text-sm">Aprende a desactivar aplicaciones de inicio, limpiar archivos temporales y liberar espacio en el disco duro para que tu PC recupere su velocidad original en 5 sencillos pasos.</p>
+            </div>
+            <div class="px-8 pb-8 mt-auto">
+                <button class="w-full bg-slate-50 hover:bg-brand-50 text-brand-600 font-semibold py-3 rounded-lg transition-colors duration-300 border border-slate-100 hover:border-brand-100 flex justify-center items-center">
+                    Leer artículo completo <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                </button>
+            </div>
+        </article>
+
+        <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl border border-slate-100 overflow-hidden transform hover:-translate-y-1 transition-all duration-300 flex flex-col">
+            <div class="h-2 bg-emerald-500 w-full"></div>
+            <div class="p-8 flex-grow">
+                <div class="flex items-center mb-4 text-emerald-600">
+                    <i class="fa-solid fa-wifi text-2xl mr-3"></i>
+                    <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Redes y Conexión</span>
+                </div>
+                <h3 class="text-2xl font-bold text-slate-800 mb-3">Solución: No hay conexión a Internet</h3>
+                <p class="text-slate-500 mb-6 leading-relaxed text-sm">Pasos definitivos para diagnosticar problemas de red, reiniciar tu adaptador Wi-Fi, renovar tu IP y vaciar la caché DNS a través de la consola de comandos (CMD).</p>
+            </div>
+            <div class="px-8 pb-8 mt-auto">
+                <button class="w-full bg-slate-50 hover:bg-emerald-50 text-emerald-600 font-semibold py-3 rounded-lg transition-colors duration-300 border border-slate-100 hover:border-emerald-100 flex justify-center items-center">
+                    Leer artículo completo <i class="fa-solid fa-arrow-right ml-2 text-sm"></i>
+                </button>
+            </div>
+        </article>
+    </div>
+</main>
+
+<%- include('partials/footer') %>
